@@ -1,1 +1,2 @@
-V1.4: replace index.html in existing V1.3 repository. Keep characters/ and arenas/. Open GitHub Pages and refresh.
+BIOME MONSTERS V1.5
+Upload index.html to existing repository. Keep characters/ and arenas/. CSS sprite animations and procedural audio; no skeletal 3D.
