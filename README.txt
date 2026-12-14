@@ -1,1 +1,1 @@
-V1.6: Upload index.html and audio/ to existing repository. Keep characters/ and arenas/. Click once to unlock audio. Original synthesized music and SFX; no external assets.
+V1.7: replace index.html only. Keep audio, characters and arenas from V1.6. VFX Quality: low, medium, high, reduced. Canvas effects are procedural, not sprite sheets.
