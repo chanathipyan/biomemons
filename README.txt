@@ -1,2 +1,1 @@
-BIOME MONSTERS V1.5
-Upload index.html to existing repository. Keep characters/ and arenas/. CSS sprite animations and procedural audio; no skeletal 3D.
+V1.6: Upload index.html and audio/ to existing repository. Keep characters/ and arenas/. Click once to unlock audio. Original synthesized music and SFX; no external assets.
