@@ -1,5 +1,3 @@
-BIOME MONSTERS V1.0
-Open index.html directly in a browser. No server or dependencies required.
-GitHub Pages: create repository, upload index.html and optional master-database.json, commit, Settings > Pages > Deploy from a branch > main / root > Save.
-Database JSON is a reference export; the standalone HTML embeds its own data.
-Prototype: emoji graphics, no audio or multiplayer. Hard AI uses heuristic scoring, not lookahead. Aquatic arenas use mirror 1v1; Nexus supports mixed 3v3. Biology and balance require classroom validation.
+BIOME MONSTERS V1.2 - Hybrid Monsters Edition
+Upload index.html and the characters folder together to the repository root. Keep the existing Pages settings.
+Original V1.1 battle rules, skills, AI and SVG arenas retained. Character artwork is PNG, not real-time 3D.
