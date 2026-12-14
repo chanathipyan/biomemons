@@ -1,0 +1,572 @@
+{
+  "monsters": [
+    {
+      "id": 1,
+      "name": "VERDAGUAR",
+      "biome": "ป่าดิบชื้น",
+      "stats": [
+        80,
+        100,
+        65,
+        90,
+        65
+      ],
+      "biology": "จากัวร์: ลายบนตัวช่วยพรางตัวในป่า",
+      "passive": "Jungle Camouflage",
+      "skills": [
+        [
+          "Jungle Claw",
+          40,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Ambush Strike",
+          65,
+          25,
+          1,
+          "first"
+        ],
+        [
+          "Shadow Hide",
+          0,
+          20,
+          2,
+          "ev30"
+        ],
+        [
+          "Crushing Fang",
+          90,
+          40,
+          3,
+          "pierce"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "name": "SANDFANG",
+      "biome": "ทะเลทราย",
+      "stats": [
+        70,
+        65,
+        55,
+        105,
+        105
+      ],
+      "biology": "เฟนเนก: หูใหญ่ช่วยระบายความร้อนและออกหากินกลางคืน",
+      "passive": "Heat Dissipation",
+      "skills": [
+        [
+          "Sand Dash",
+          35,
+          10,
+          0,
+          "",
+          1
+        ],
+        [
+          "Thermal Release",
+          0,
+          15,
+          2,
+          "heatheal"
+        ],
+        [
+          "Burrow Escape",
+          0,
+          20,
+          2,
+          "guard60"
+        ],
+        [
+          "Dune Cyclone",
+          75,
+          35,
+          3,
+          "acc15"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "SOLARION",
+      "biome": "สะวันนา",
+      "stats": [
+        90,
+        110,
+        70,
+        75,
+        55
+      ],
+      "biology": "สิงโต: มีพฤติกรรมร่วมมือกันล่า",
+      "passive": "Predator Instinct",
+      "skills": [
+        [
+          "Savanna Claw",
+          45,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Royal Roar",
+          0,
+          20,
+          2,
+          "atkdown"
+        ],
+        [
+          "Predator Rush",
+          70,
+          30,
+          1,
+          "home15"
+        ],
+        [
+          "Solar Fang",
+          95,
+          45,
+          3,
+          "recoil"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "name": "TERRABISON",
+      "biome": "ทุ่งหญ้าเขตอบอุ่น",
+      "stats": [
+        120,
+        75,
+        110,
+        40,
+        55
+      ],
+      "biology": "ไบซัน: เคี้ยวเอื้องและมีขนช่วยรับมืออากาศหนาว",
+      "passive": "Massive Body",
+      "skills": [
+        [
+          "Horn Bash",
+          40,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Herd Defense",
+          0,
+          20,
+          2,
+          "def35"
+        ],
+        [
+          "Grassland Recovery",
+          0,
+          25,
+          3,
+          "grassheal"
+        ],
+        [
+          "Earth Stampede",
+          80,
+          35,
+          3,
+          "spd20"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "name": "AUTUMHORN",
+      "biome": "ป่าผลัดใบ",
+      "stats": [
+        85,
+        60,
+        75,
+        85,
+        95
+      ],
+      "biology": "กวางหางขาว: เปลี่ยนลักษณะขนและพฤติกรรมตามฤดู",
+      "passive": "Seasonal Adaptation",
+      "skills": [
+        [
+          "Antler Strike",
+          35,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Seasonal Coat",
+          0,
+          20,
+          2,
+          "coat"
+        ],
+        [
+          "Forage Recovery",
+          0,
+          25,
+          3,
+          "heal25"
+        ],
+        [
+          "Autumn Sanctuary",
+          0,
+          40,
+          4,
+          "teamheal"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "name": "BOREAWOLF",
+      "biome": "ไทกา",
+      "stats": [
+        85,
+        90,
+        75,
+        80,
+        70
+      ],
+      "biology": "หมาป่าสีเทา: ขนหลายชั้นและการล่าเป็นฝูง",
+      "passive": "Pack Instinct",
+      "skills": [
+        [
+          "Boreal Bite",
+          40,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Pack Howl",
+          0,
+          20,
+          2,
+          "atk25"
+        ],
+        [
+          "Winter Fur",
+          0,
+          15,
+          2,
+          "cold70"
+        ],
+        [
+          "Alpha Hunt",
+          85,
+          40,
+          3,
+          "pack"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "name": "FROSTFOX",
+      "biome": "ทุนดรา",
+      "stats": [
+        75,
+        65,
+        65,
+        90,
+        105
+      ],
+      "biology": "จิ้งจอกอาร์กติก: ขนหนาและหูเล็กช่วยลดการสูญเสียความร้อน",
+      "passive": "Thermal Insulation",
+      "skills": [
+        [
+          "Frost Claw",
+          35,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Snow Camouflage",
+          0,
+          20,
+          2,
+          "snowev"
+        ],
+        [
+          "Winter Coat",
+          0,
+          20,
+          2,
+          "def30"
+        ],
+        [
+          "Arctic Ambush",
+          75,
+          35,
+          3,
+          "home25"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "name": "THORNHOP",
+      "biome": "ไม้พุ่มเมดิเตอร์เรเนียน",
+      "stats": [
+        70,
+        55,
+        55,
+        120,
+        100
+      ],
+      "biology": "กระต่ายยุโรป: ใช้โพรงและพุ่มไม้หลบภัย",
+      "passive": "Escape Instinct",
+      "skills": [
+        [
+          "Rapid Kick",
+          35,
+          10,
+          0,
+          "",
+          1
+        ],
+        [
+          "Shrub Hide",
+          0,
+          15,
+          2,
+          "ev30"
+        ],
+        [
+          "Burrow Rest",
+          0,
+          25,
+          3,
+          "dryheal"
+        ],
+        [
+          "Thorn Rush",
+          70,
+          30,
+          2,
+          "spd25"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "name": "BETTAZOR",
+      "biome": "น้ำจืด",
+      "stats": [
+        75,
+        95,
+        60,
+        80,
+        90
+      ],
+      "biology": "ปลากัด: อวัยวะ labyrinth ช่วยหายใจจากอากาศเหนือผิวน้ำ",
+      "passive": "Labyrinth Breathing",
+      "skills": [
+        [
+          "Fin Strike",
+          40,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Surface Breath",
+          0,
+          15,
+          2,
+          "oxygenheal"
+        ],
+        [
+          "Territorial Display",
+          0,
+          20,
+          2,
+          "atkdown"
+        ],
+        [
+          "Aqua Duelist",
+          85,
+          40,
+          3,
+          "home20"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "name": "OCTOMYST",
+      "biome": "น้ำเค็ม",
+      "stats": [
+        80,
+        70,
+        65,
+        85,
+        100
+      ],
+      "biology": "หมึกสาย: เปลี่ยนสี พ่นหมึก และพ่นน้ำผ่านไซฟอน",
+      "passive": "Chromatophore",
+      "skills": [
+        [
+          "Tentacle Strike",
+          40,
+          10,
+          0,
+          ""
+        ],
+        [
+          "Ink Cloud",
+          0,
+          20,
+          2,
+          "acc25"
+        ],
+        [
+          "Jet Escape",
+          0,
+          15,
+          2,
+          "guard70",
+          2
+        ],
+        [
+          "Abyssal Bind",
+          75,
+          35,
+          3,
+          "spd35"
+        ]
+      ]
+    }
+  ],
+  "biomes": [
+    "ป่าดิบชื้น",
+    "ทะเลทราย",
+    "สะวันนา",
+    "ทุ่งหญ้าเขตอบอุ่น",
+    "ป่าผลัดใบ",
+    "ไทกา",
+    "ทุนดรา",
+    "ไม้พุ่มเมดิเตอร์เรเนียน",
+    "น้ำจืด",
+    "น้ำเค็ม",
+    "Biome Nexus"
+  ],
+  "matrix": [
+    [
+      3,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      3,
+      2,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      3,
+      2,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      0,
+      3
+    ]
+  ],
+  "skillDescriptions": {
+    "first": "โจมตีเพิ่ม 20% เมื่อออกก่อน",
+    "ev30": "หลบหลีก +30%",
+    "pierce": "ทะลุ DEF 20%",
+    "heatheal": "ฟื้น HP 10% และระงับความร้อนรอบนี้",
+    "guard60": "ลดความเสียหาย 60% รอบนี้",
+    "acc15": "ลดความแม่นยำ 15%",
+    "atkdown": "ลด ATK 20%",
+    "home15": "โจมตีเพิ่ม 15% ในถิ่นหลัก",
+    "recoil": "สะท้อนกลับ 15%",
+    "def35": "DEF +35%",
+    "grassheal": "ฟื้น HP 20–30%",
+    "spd20": "SPD -20%",
+    "coat": "DEF +20%, ADP +25%",
+    "heal25": "ฟื้น HP 25%",
+    "teamheal": "ฟื้นทีม 15%",
+    "atk25": "ATK +25%",
+    "cold70": "ลดความเสียหายหนาว 70% 3 เทิร์น",
+    "pack": "โจมตีเพิ่ม 15% เมื่อทีมครบ",
+    "snowev": "หลบหลีก +20–35%",
+    "def30": "DEF +30%",
+    "home25": "โจมตีเพิ่ม 25% ในถิ่นหลัก",
+    "dryheal": "ฟื้น HP 20% ระงับขาดน้ำรอบนี้",
+    "spd25": "SPD -25%",
+    "oxygenheal": "ฟื้น HP 15% ระงับออกซิเจนต่ำรอบนี้",
+    "home20": "โจมตีเพิ่ม 20% ในถิ่นหลัก",
+    "acc25": "ลดความแม่นยำ 25%",
+    "guard70": "ลดความเสียหาย 70% รอบนี้",
+    "spd35": "SPD -35%"
+  }
+}
